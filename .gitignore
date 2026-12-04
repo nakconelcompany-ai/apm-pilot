@@ -4,6 +4,7 @@ data/uploads/
 .env
 *.log
 /public/*
+!/public/site-footer.js
 !/public/slide [1-5].png
 !/public/promises-*.jpg
 !/public/vendor/
