@@ -7,7 +7,8 @@ registrations only when `DATABASE_URL` is absent.
 
 The form asks whether registrants have a voter's card. Selecting Yes reveals
 the scan/upload details; selecting No allows submission without an image.
-Ward, polling unit, and bank details can all be left blank. No-card records store
+The APM UNITED supporters' engagement form does not collect bank details.
+Ward and polling unit can be left blank. No-card records store
 `hasVoterCard: "no"` and `voterCardFile: null`, and the admin dashboard displays
 "No Voter Card". Blank optional details display as "Not provided" in admin.
 

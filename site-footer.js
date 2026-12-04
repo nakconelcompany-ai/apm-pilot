@@ -9,7 +9,7 @@
     '.apm-site-footer .apm-footer-top{display:flex;flex-wrap:wrap;gap:34px;justify-content:space-between;align-items:flex-start}' +
     '.apm-site-footer .apm-footer-brand{display:flex;gap:14px;align-items:center;color:#111827;text-decoration:none}' +
     '.apm-site-footer .apm-footer-brand img{width:54px!important;height:54px!important;border-radius:50%!important;object-fit:contain}' +
-    '.apm-site-footer .apm-footer-name{font-weight:800;font-size:19px;color:#008751;letter-spacing:-.02em}' +
+    '.apm-site-footer .apm-footer-name{font-weight:800;font-size:clamp(14px,3.8vw,19px);color:#008751;letter-spacing:-.02em}' +
     '.apm-site-footer .apm-footer-tagline{font-size:13px;color:#6b7280;font-style:italic}' +
     '.apm-site-footer .apm-footer-column h4{font-size:13.5px;margin:0 0 12px;color:#0052cc;font-weight:800}' +
     '.apm-site-footer .apm-footer-column a,.apm-site-footer .apm-footer-column p{display:block;color:#374151;text-decoration:none;font-size:15px;margin:0 0 8px}' +
@@ -23,11 +23,11 @@
     '<div class="apm-footer-top">' +
       '<a class="apm-footer-brand" href="/" aria-label="APM4OYO home">' +
         '<img src="apm%20logo.jfif" alt="APM4OYO logo">' +
-        '<span><span class="apm-footer-name">APM 2027</span><br><span class="apm-footer-tagline">Allied People’s Movement for a stronger Oyo.</span></span>' +
+        '<span><span class="apm-footer-name">APM SUPPORT MOVEMENT</span><br><span class="apm-footer-tagline">Allied People’s Movement for a stronger Oyo.</span></span>' +
       '</a>' +
-      '<div class="apm-footer-column"><h4>Explore</h4><a href="/">Home</a><a href="/our-promises">Our Promises</a><a href="/#register">Join the APM4OYO Network</a></div>' +
+      '<div class="apm-footer-column"><h4>Explore</h4><a href="/">Home</a><a href="/our-promises">Our Promises</a><a href="/#register">Supporters&#39; Engagement Form</a></div>' +
       '<div class="apm-footer-column"><h4>APM4OYO</h4><p>Oyo State, Nigeria</p></div>' +
     '</div>' +
-    '<div class="apm-footer-bottom"><span>© ' + new Date().getFullYear() + ' APM 2027. All rights reserved.</span><span>Connect · Listen · Empower · Engage</span></div>' +
+    '<div class="apm-footer-bottom"><span>© ' + new Date().getFullYear() + ' APM SUPPORT MOVEMENT. All rights reserved.</span><span>Connect · Listen · Empower · Engage</span></div>' +
   '</div>';
 })();
